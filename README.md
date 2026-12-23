@@ -29,3 +29,4 @@ Sou formado em **Análise e Desenvolvimento de Sistemas** (2026) e tenho experi�
 ## 📫 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge)](https://www.linkedin.com/in/alysson-ramalho/)
+
